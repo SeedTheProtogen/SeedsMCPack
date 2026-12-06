@@ -1,0 +1,12 @@
+name = "FTB Ranks (NeoForge)"
+filename = "ftb-ranks-neoforge-2101.1.5.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "04fc76654d3818e658e35b597a056265b09920c2"
+
+[update.curseforge]
+file-id = 8878560
+project-id = 314905

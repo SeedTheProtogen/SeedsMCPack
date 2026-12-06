@@ -1,0 +1,12 @@
+name = "Allthemodium - Ender IO Capacitor Additions"
+filename = "capacitoradditions-2.0.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "a84b49e3dd3b4940665d03662b1b74d7f672b218"
+
+[update.curseforge]
+file-id = 7635077
+project-id = 1168314

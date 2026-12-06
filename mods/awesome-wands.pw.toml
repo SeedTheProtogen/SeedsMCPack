@@ -1,0 +1,12 @@
+name = "Awesome Wands"
+filename = "awesomewands-1.0.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "5c08763d379997852cc14029dcdc12c4a88d062f"
+
+[update.curseforge]
+file-id = 7012008
+project-id = 1332523

@@ -1,0 +1,12 @@
+name = "Immersive Aircraft - Steampunked"
+filename = "ia_steampunked-1.0.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xFlTbWop/versions/gDd7W9Vj/ia_steampunked-1.0.0-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "79f0c99f40f78819fe4027ab1f533e5b2abadcdd0dd8f64e123564299f7b9f33fe3e5204a81bbaf54e01312a66a13744063f853da7a78a53403ed7db416c7e62"
+
+[update.modrinth]
+mod-id = "xFlTbWop"
+version = "gDd7W9Vj"

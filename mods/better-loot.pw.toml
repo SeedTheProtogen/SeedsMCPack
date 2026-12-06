@@ -1,0 +1,12 @@
+name = "Better Loot"
+filename = "betterloot-2.0+1.21.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "a75b13af0e7f10435609768dcc28d657ba9c50af"
+
+[update.curseforge]
+file-id = 7026274
+project-id = 906394

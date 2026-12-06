@@ -1,0 +1,12 @@
+name = "Abyssborne - DISCONTINUED"
+filename = "abyssborne-1.0.0-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "0556e5aa0624853ed3d74d471521de69bbe89e2c"
+
+[update.curseforge]
+file-id = 6874139
+project-id = 1324514

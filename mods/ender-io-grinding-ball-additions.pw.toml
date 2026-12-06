@@ -1,0 +1,12 @@
+name = "Allthemodium - Ender IO Grinding Ball Additions"
+filename = "grindingballadditions-2.1.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "a7052507a72e8e2f38d61fef2799f086e96b30ca"
+
+[update.curseforge]
+file-id = 7962879
+project-id = 1432960

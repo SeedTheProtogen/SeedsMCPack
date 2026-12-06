@@ -1,0 +1,12 @@
+name = "Aviator Dreams Reloaded"
+filename = "aviator_dreams_reloaded-neoforge-1.2.8+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AOYDdieB/versions/QeTPZ8Yc/aviator_dreams_reloaded-neoforge-1.2.8%2B1.21.1.jar"
+hash-format = "sha512"
+hash = "4e7e98487d478dabca19721ba472c8953e79c973281bb046f0c24c4f41d3127afc436536978a03abd78547fcb86443b7c7c174c1b9d0cd99b12b7607f9e1dc0f"
+
+[update.modrinth]
+mod-id = "AOYDdieB"
+version = "QeTPZ8Yc"

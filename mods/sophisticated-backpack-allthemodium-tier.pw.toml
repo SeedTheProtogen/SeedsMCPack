@@ -1,0 +1,12 @@
+name = "Sophisticated Backpack Allthemodium Tier"
+filename = "backpack_allthemodium_upgrade-2.4.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "8c383e1d8a7f21cfae83a04bdc693bb72bbd7430"
+
+[update.curseforge]
+file-id = 6842146
+project-id = 1198838

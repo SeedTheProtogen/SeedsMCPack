@@ -1,0 +1,12 @@
+name = "Civilian Aviation - Immersive Aircraft"
+filename = "civilian_aviation-1.0.3-1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/j79fE2us/versions/LN778LdN/civilian_aviation-1.0.3-1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "9f7a85f487246add11ee457ab557a08552cc73a648bd613ef873f2c242e57f7230712cfd40d467a6021815149deff8f3ed095af562729c07e57080d7a3397331"
+
+[update.modrinth]
+mod-id = "j79fE2us"
+version = "LN778LdN"

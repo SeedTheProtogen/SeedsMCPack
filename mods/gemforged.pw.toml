@@ -1,0 +1,12 @@
+name = "Gemforged - Gem Artifacts"
+filename = "gemforged-4.0.1+mc1.21.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "d9e68475acf1854f1bdc2f028247b5ab4b0bf0b3"
+
+[update.curseforge]
+file-id = 7561983
+project-id = 1346380
