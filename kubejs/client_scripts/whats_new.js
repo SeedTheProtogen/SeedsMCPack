@@ -1,9 +1,9 @@
 // Seed's Fan Modpack - "what's new" text at the bottom of the title screen.
 // To change it for the next update, just edit the lines below (keep the quotes and commas).
 const WHATS_NEW = [
-  "Seed's Fan Modpack v1.2.1 - What's new:",
-  'Easy Villagers, Enderman Overhaul, Pylons, Shrink',
-  'Controlling, Entity Culling, ImmediatelyFast'
+  "Seed's Fan Modpack v1.2.2 - What's new:",
+  'Etched music discs, Leaves Be Gone, a bigger /shop',
+  'Discord leaderboard, Noisium, Spark'
 ]
 const WHATS_NEW_COLOR = 0xAAAAAA // gray
 

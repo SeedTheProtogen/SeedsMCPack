@@ -965,7 +965,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
-hash = "dfa8f7475dc5882279fc6007142831da1878f453700fa5099dabcad3642d2b1f"
+hash = "6c627a020a2e46dc8fe790718d139994e1603705838430f56dbd7dceb8be6b6e"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
@@ -973,7 +973,7 @@ hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
 file = "kubejs/client_scripts/whats_new.js"
-hash = "81a6989b638e78add391e8b83e18c5cd326511ec19218902515c629cddf5db64"
+hash = "c5e7f2abc06ab642434628cdc32fbb784ba9071724737fb53687c29cdfa19977"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -997,7 +997,11 @@ hash = "f2ab9d3a26f8db2dec6595141815be4e7ae11393ab28ea126e64b055c5a35463"
 
 [[files]]
 file = "kubejs/server_scripts/cash.js"
-hash = "fd542e48fefb47990c965272c01cc5ef6c30e6284889308292ede03c93e44bd3"
+hash = "4a0624a1afb287bac74e22a3152304bb30d531ea6a56ad27cb6c4c75279c0946"
+
+[[files]]
+file = "kubejs/server_scripts/welcome.js"
+hash = "331335ec63d3e61c7fc7def156bad2f6526b4ec98546bf5c82cd9dd4f72399ea"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
@@ -1318,6 +1322,11 @@ hash = "b8d6631445acbcbc15deca5ad2049d0cbef28e5a5c80d57405fe10e301cf6661"
 metafile = true
 
 [[files]]
+file = "mods/etched.pw.toml"
+hash = "40ceeb1d26c2dec2f6975ab0cf43126e7f6e7708e32d80ff0828334e3a3f2759"
+metafile = true
+
+[[files]]
 file = "mods/explorers-compass.pw.toml"
 hash = "7056fb7f39b5a08f54e0290adb11367c016e0d707d21f7453435bc54e0f50383"
 metafile = true
@@ -1493,6 +1502,11 @@ hash = "4afde45f2c8e5f281f6631255e1124239d0b473998cec9c37d60d5069efbeac4"
 metafile = true
 
 [[files]]
+file = "mods/leaves-be-gone.pw.toml"
+hash = "6386f10b46056fc8f003d62715faab06527143bb9a9afb40f7e6a922abd74ede"
+metafile = true
+
+[[files]]
 file = "mods/lootr.pw.toml"
 hash = "d5db84604d1e854129174147148966b264662bc49ca8c3e0eb8efdbab71ef47e"
 metafile = true
@@ -1563,6 +1577,11 @@ hash = "6f317710a24d3d0908c22b70970b222b95a079005257f40f0ba773ae9b48498d"
 metafile = true
 
 [[files]]
+file = "mods/noisiumforked.pw.toml"
+hash = "5135baf1c100d5b0ab9a42212345e859f766887db4b2e80251c7ca64200b4d4b"
+metafile = true
+
+[[files]]
 file = "mods/numismatics.pw.toml"
 hash = "2059aadf86b951e021082094101092a2d2a5f3749dbf26c597f13e67afeee075"
 metafile = true
@@ -1595,6 +1614,11 @@ metafile = true
 [[files]]
 file = "mods/productivebees.pw.toml"
 hash = "a89e3690ce50bd3824ed03ffbdb7230b52cc6cb528bc55996f87b179128a14e5"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "342d99ff66bf69ee936ecf06fcf95f2f1e930b5225169774e3d9ca6b2e6c1b1d"
 metafile = true
 
 [[files]]
@@ -1700,6 +1724,11 @@ metafile = true
 [[files]]
 file = "mods/sound.pw.toml"
 hash = "5298077320fd9554f97e30b71a14f0acb4fe0c6bfa62dabece1fd370a4dcc02c"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "79cd57ccfda56544daae2d18125b795c4f84f0d81a818d2f3df2a5fd44623d33"
 metafile = true
 
 [[files]]

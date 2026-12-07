@@ -9,7 +9,8 @@
 //    /withdraw <amount>            Cash -> Create: Numismatics coins
 //    /deposit                      all Numismatics coins in your inventory -> Cash
 //    /sell [all]                   sell the item in your hand
-//    /shop  /shop buy <id> [n]     the server shop
+//    /shop [category]              the server shop (by category)
+//    /shop buy <name> [n]          buy from the shop
 //  Admin (op):
 //    /eco give|take|set <player> <amount>      /eco balance <player>
 //
@@ -68,22 +69,78 @@ const CASH = {
     'allthemodium:unobtainium_ingot': 600,
   },
 
-  // /shop: key -> [item, how many you get, price in Cash]
+  // /shop: categories -> items.  name: [item, how many you get, price in Cash]
+  // Item names must be unique across ALL categories (they're what /shop buy uses).
   shop: {
-    bread:      ['minecraft:bread', 16, 30],
-    steak:      ['minecraft:cooked_beef', 16, 50],
-    torches:    ['minecraft:torch', 64, 40],
-    saplings:   ['minecraft:oak_sapling', 16, 20],
-    bonemeal:   ['minecraft:bone_meal', 64, 60],
-    nametag:    ['minecraft:name_tag', 1, 150],
-    saddle:     ['minecraft:saddle', 1, 200],
-    xpbottle:   ['minecraft:experience_bottle', 16, 250],
-    waystone:   ['waystones:warp_dust', 8, 150],
-    backpack:   ['sophisticatedbackpacks:backpack', 1, 300],
-    andesite:   ['create:andesite_alloy', 32, 200],
-    elytra:     ['minecraft:elytra', 1, 25000],
+    basics: { label: 'Basics', items: {
+      bread:       ['minecraft:bread', 16, 30],
+      steak:       ['minecraft:cooked_beef', 16, 50],
+      goldenapple: ['minecraft:golden_apple', 4, 300],
+      torches:     ['minecraft:torch', 64, 40],
+      saplings:    ['minecraft:oak_sapling', 16, 20],
+      bonemeal:    ['minecraft:bone_meal', 64, 60],
+      fireworks:   ['minecraft:firework_rocket', 64, 200],
+    } },
+    building: { label: 'Building', items: {
+      logs:        ['minecraft:oak_log', 64, 80],
+      stonebricks: ['minecraft:stone_bricks', 64, 50],
+      glass:       ['minecraft:glass', 64, 60],
+      concrete:    ['minecraft:white_concrete', 64, 80],
+      smoothquartz:['minecraft:smooth_quartz', 16, 120],
+      slime:       ['minecraft:slime_ball', 16, 120],
+    } },
+    resources: { label: 'Resources', items: {
+      iron:        ['minecraft:iron_ingot', 16, 100],
+      gold:        ['minecraft:gold_ingot', 16, 150],
+      diamond:     ['minecraft:diamond', 1, 120],
+      enderpearls: ['minecraft:ender_pearl', 8, 80],
+      blazerods:   ['minecraft:blaze_rod', 8, 120],
+      coalblocks:  ['minecraft:coal_block', 16, 200],
+      planefuel:   ['densefuel:dense_fuel', 16, 150],
+    } },
+    tech: { label: 'Tech', items: {
+      andesite:    ['create:andesite_alloy', 32, 200],
+      brass:       ['create:brass_ingot', 16, 200],
+      cogwheels:   ['create:cogwheel', 32, 150],
+      shafts:      ['create:shaft', 64, 100],
+      osmium:      ['mekanism:ingot_osmium', 16, 150],
+      steel:       ['mekanism:ingot_steel', 16, 250],
+      certus:      ['ae2:certus_quartz_crystal', 16, 100],
+      fluix:       ['ae2:fluix_crystal', 16, 200],
+      silicon:     ['ae2:silicon', 16, 120],
+      skystone:    ['ae2:sky_stone_block', 16, 150],
+    } },
+    farming: { label: 'Farming', items: {
+      essence:     ['mysticalagriculture:inferium_essence', 64, 150],
+      inferiumseeds: ['mysticalagriculture:inferium_seeds', 4, 400],
+      prosperity:  ['mysticalagriculture:prosperity_shard', 16, 300],
+      fertilizer:  ['mysticalagriculture:fertilized_essence', 16, 200],
+      villager:    ['minecraft:villager_spawn_egg', 1, 1500],
+      bee:         ['minecraft:bee_spawn_egg', 1, 500],
+    } },
+    travel: { label: 'Travel', items: {
+      waystone:    ['waystones:waystone', 1, 800],
+      warpstone:   ['waystones:warp_stone', 1, 1500],
+      warpdust:    ['waystones:warp_dust', 8, 150],
+      returnscroll:['waystones:return_scroll', 4, 200],
+      saddle:      ['minecraft:saddle', 1, 200],
+      nametag:     ['minecraft:name_tag', 1, 150],
+    } },
+    rare: { label: 'Rare', items: {
+      xpbottle:    ['minecraft:experience_bottle', 16, 250],
+      backpack:    ['sophisticatedbackpacks:backpack', 1, 300],
+      shulkershells: ['minecraft:shulker_shell', 2, 1500],
+      totem:       ['minecraft:totem_of_undying', 1, 5000],
+      elytra:      ['minecraft:elytra', 1, 25000],
+    } },
   },
 }
+
+// every shop item by name, plus which category it's in
+var SHOP_ITEMS = {}
+Object.keys(CASH.shop).forEach(c => {
+  Object.keys(CASH.shop[c].items).forEach(k => { SHOP_ITEMS[k] = { entry: CASH.shop[c].items[k], cat: c } })
+})
 
 // ------------------------------------------------------------ STORAGE
 const $CompoundTag = Java.loadClass('net.minecraft.nbt.CompoundTag')
@@ -366,7 +423,8 @@ ServerEvents.commandRegistry(event => {
     let p = playerOf(ctx); if (!p) return 0
     let server = ctx.source.server
     let key = String(Arguments.WORD.getResult(ctx, 'item')).toLowerCase()
-    let entry = CASH.shop[key]
+    let found = SHOP_ITEMS[key]
+    let entry = found ? found.entry : null
     if (!entry) { tell(p, '§cNo shop item called "' + key + '". Type /shop to see the list.'); return 0 }
     if (times <= 0 || times > 64) { tell(p, '§cBuy between 1 and 64 at a time.'); return 0 }
     let cost = entry[2] * times
@@ -378,20 +436,34 @@ ServerEvents.commandRegistry(event => {
     logTx(nameOf(p) + ' bought ' + times + 'x ' + key + ' for ' + cost)
     return 1
   }
+  function listShopCategories(ctx) {
+    reply(ctx, '§eServer shop §7- pick a category: §f/shop <category>')
+    Object.keys(CASH.shop).forEach(c => {
+      reply(ctx, '§f' + c + ' §7- ' + CASH.shop[c].label + ' (' + Object.keys(CASH.shop[c].items).length + ' items)')
+    })
+    reply(ctx, '§7Buy with §f/shop buy <name> [times]')
+    return 1
+  }
+  function listShopCategory(ctx) {
+    let c = String(Arguments.WORD.getResult(ctx, 'category')).toLowerCase()
+    let cat = CASH.shop[c]
+    if (!cat) { reply(ctx, '§cNo category called "' + c + '".'); return listShopCategories(ctx) }
+    reply(ctx, '§e' + cat.label + ' §7(/shop buy <name> [times])')
+    Object.keys(cat.items).forEach(k => {
+      let e = cat.items[k]
+      reply(ctx, '§f' + k + ' §7- ' + e[1] + 'x ' + e[0] + ' for §e' + fmt(e[2]))
+    })
+    return 1
+  }
   event.register(Commands.literal('shop')
-    .executes(W(ctx => {
-      reply(ctx, '§eServer shop §7(/shop buy <name> [times])')
-      Object.keys(CASH.shop).forEach(k => {
-        let e = CASH.shop[k]
-        reply(ctx, '§f' + k + ' §7- ' + e[1] + 'x ' + e[0] + ' for §e' + fmt(e[2]))
-      })
-      return 1
-    }))
+    .executes(W(ctx => listShopCategories(ctx)))
     .then(Commands.literal('buy')
       .then(Commands.argument('item', Arguments.WORD.create(event))
         .executes(W(ctx => buy(ctx, 1)))
         .then(Commands.argument('times', Arguments.INTEGER.create(event))
-          .executes(W(ctx => buy(ctx, Arguments.INTEGER.getResult(ctx, 'times'))))))))
+          .executes(W(ctx => buy(ctx, Arguments.INTEGER.getResult(ctx, 'times')))))))
+    .then(Commands.argument('category', Arguments.WORD.create(event))
+      .executes(W(ctx => listShopCategory(ctx)))))
 
   // ---------- /eco (operators)
   function ecoAction(op) {
@@ -425,4 +497,59 @@ ServerEvents.commandRegistry(event => {
           reply(ctx, nameOf(t) + ' has §e' + fmt(getBal(ctx.source.server, t)))
           return 1
         })))))
+})
+
+// ------------------------------------------------------------ STATS EXPORT
+// Writes seedsfan/stats.json in the server folder every 5 minutes so the
+// Discord control bot can post the leaderboard (Cash + quests completed).
+// Playtime / kills / deaths come straight from Minecraft's own stats files.
+const STATS_FILE = 'seedsfan/stats.json'
+const STATS_EVERY_TICKS = 6000   // 5 minutes
+const $UUID = Java.loadClass('java.util.UUID')
+var $QuestFile = null
+var $TeamsAPI = null
+try { $QuestFile = Java.loadClass('dev.ftb.mods.ftbquests.quest.ServerQuestFile') } catch (e) { console.warn('[Cash] FTB Quests not found, no quest stats: ' + e) }
+try { $TeamsAPI = Java.loadClass('dev.ftb.mods.ftbteams.api.FTBTeamsAPI') } catch (e) { console.warn('[Cash] FTB Teams not found, no quest stats: ' + e) }
+
+function exportStats(server) {
+  var root = cashRoot(server)
+  var file = $QuestFile ? $QuestFile.INSTANCE : null
+  var quests = []
+  if (file) file.forAllQuests(q => { quests.push(q) })
+  var teamCounts = {}
+  var players = []
+  root.getAllKeys().forEach(k => {
+    var key = String(k)
+    var t = root.getCompound(key)
+    var entry = { uuid: key, name: String(t.getString('name')), cash: Number(t.getLong('bal')), quests: -1 }
+    try {
+      if (file && $TeamsAPI && key.indexOf('name:') !== 0) {
+        var opt = $TeamsAPI.api().getManager().getTeamForPlayerID($UUID.fromString(key))
+        if (opt.isPresent()) {
+          var team = opt.get()
+          var tid = String(team.getId())
+          if (teamCounts[tid] === undefined) {
+            var td = file.getNullableTeamData(team.getId())
+            var n = 0
+            if (td) { for (var i = 0; i < quests.length; i++) { if (td.isCompleted(quests[i])) n++ } }
+            teamCounts[tid] = n
+          }
+          entry.quests = teamCounts[tid]
+        }
+      }
+    } catch (e) { }
+    players.push(entry)
+  })
+  JsonIO.write(STATS_FILE, { updated: Date.now(), totalQuests: quests.length, players: players })
+}
+
+var statsTicks = 0
+ServerEvents.tick(event => {
+  statsTicks++
+  if (statsTicks < STATS_EVERY_TICKS) return
+  statsTicks = 0
+  try { exportStats(event.server) } catch (e) { console.error('[Cash] stats export failed: ' + e) }
+})
+ServerEvents.loaded(event => {
+  try { exportStats(event.server) } catch (e) { console.error('[Cash] stats export failed: ' + e) }
 })
