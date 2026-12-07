@@ -965,11 +965,15 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
-hash = "e69190d8baa7234360bcec8d4b14066481fccb54727a95aac4a72d5ebf7cc38d"
+hash = "dfa8f7475dc5882279fc6007142831da1878f453700fa5099dabcad3642d2b1f"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
+
+[[files]]
+file = "kubejs/client_scripts/whats_new.js"
+hash = "81a6989b638e78add391e8b83e18c5cd326511ec19218902515c629cddf5db64"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -1125,6 +1129,11 @@ hash = "5a0511c4ed25a5a71aa98fba840ae677f8cc30f75f6cc5af118173235decd065"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "690f6fb24f9c0dc8bb59fa1aa7865f453da9b872acff8148864ff1a33cafa75f"
+metafile = true
+
+[[files]]
 file = "mods/copycats.pw.toml"
 hash = "68893e160a4aafaa2f33e9398ea2bc1d4845e1699ed686df7ddc6e8d73afbdba"
 metafile = true
@@ -1269,6 +1278,11 @@ hash = "59d9e97eadae3c8bb4f17e73a399031f120df831377542059f8ecd59adf9183c"
 metafile = true
 
 [[files]]
+file = "mods/easy-villagers.pw.toml"
+hash = "8ff57409c1a4defb3ec8169a8b687a0dbbbc806a3c00901205ea88282c5b1302"
+metafile = true
+
+[[files]]
 file = "mods/ender-io-grinding-ball-additions.pw.toml"
 hash = "66bb9f1b00e374a9102f4fd9ba907aead7e90fee1ec0c00130373798d1bb5dd7"
 metafile = true
@@ -1279,8 +1293,18 @@ hash = "c96633bcad8cff8f7521d10200d1328fed314ef8ed04d65d032b7e07a797cc82"
 metafile = true
 
 [[files]]
+file = "mods/enderman-overhaul.pw.toml"
+hash = "45a4db0f133f18cce50cd1e2296e94189d9808fe13e9c8cda9e8e9b6e3d0f94d"
+metafile = true
+
+[[files]]
 file = "mods/entity-model-features.pw.toml"
 hash = "6755982ee5b9bd09286ed85332913fb5e63a2f331b2b19fba9996abc15f482c1"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "7261ac7e25ca599ce2daa8dbede4d70b876f41472cfce3f52b8d133398f714b8"
 metafile = true
 
 [[files]]
@@ -1401,6 +1425,11 @@ metafile = true
 [[files]]
 file = "mods/ia_engines.pw.toml"
 hash = "89f02965315270eeba09d8c849dc1cb4776dfc038ea53463ac514026d88bb924"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "e0b6dcd277c36c1b24917f69d6c8bdc12029cc14451c279ff623d78ce38ef284"
 metafile = true
 
 [[files]]
@@ -1554,6 +1583,11 @@ hash = "9d56970218dd1a05f2a76db8d08bba646569b20217dbcf165e723616d76b130f"
 metafile = true
 
 [[files]]
+file = "mods/polylib.pw.toml"
+hash = "f9fe9c122ad5b3730396daedb06e21bc52ccf4a694806924d1d7700e027f50b8"
+metafile = true
+
+[[files]]
 file = "mods/powah.pw.toml"
 hash = "24bc23d8c0be522604d41a71f81ec88ffc8b188123c668605e04ad857986172e"
 metafile = true
@@ -1564,6 +1598,11 @@ hash = "a89e3690ce50bd3824ed03ffbdb7230b52cc6cb528bc55996f87b179128a14e5"
 metafile = true
 
 [[files]]
+file = "mods/pylons.pw.toml"
+hash = "85c3650cb06656906ff6b4e3b8d644c8ed051226af8780fb9f9e44ae0b4576af"
+metafile = true
+
+[[files]]
 file = "mods/relics-mod.pw.toml"
 hash = "8093741ef9512b8343295a1725edd1e9d8a4ac6ecd7746ce8e8eb5f9747438c7"
 metafile = true
@@ -1571,6 +1610,16 @@ metafile = true
 [[files]]
 file = "mods/relics-sable-compat.pw.toml"
 hash = "d59aaf24248203ef1f501f83fe33fc7a404677b815d270d02cbb1ba7adc69892"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-config.pw.toml"
+hash = "777a0487c2b458701bc6689ce665df23990d2d9cf16213346d53c9cade35c2cf"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "36c7e1d360de3bafd5c4b8c7cd2aa1bf9ccae8be5ed94379d95f69fd48aa5ca2"
 metafile = true
 
 [[files]]
@@ -1594,8 +1643,18 @@ hash = "bc4dc367b41e578d1f8d12498227396e44590a601a348614f714eb56e26e2f89"
 metafile = true
 
 [[files]]
+file = "mods/searchables.pw.toml"
+hash = "3e4f10e6a4af780cc628cfec8a59c3aeaf28a986761ab7973168e8571a22b4bc"
+metafile = true
+
+[[files]]
 file = "mods/shatterbyte-lib.pw.toml"
 hash = "198dee0d5008e01e289cbf138b8d1166ae5745d1133665e79417259413d00aa8"
+metafile = true
+
+[[files]]
+file = "mods/shrink.pw.toml"
+hash = "e1ce6d5c55ee1c6ff6a6f06be60c696a6a221a9006efd391215e8fbdee9dc589"
 metafile = true
 
 [[files]]
