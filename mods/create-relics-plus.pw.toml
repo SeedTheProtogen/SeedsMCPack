@@ -1,0 +1,12 @@
+name = "Create: Relics plus"
+filename = "createrelicsplus-1.6.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "d89b81f2c7fc7237075aea577a1f46626ff85675"
+
+[update.curseforge]
+file-id = 9963834
+project-id = 1556524

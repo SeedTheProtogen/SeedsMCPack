@@ -1,0 +1,12 @@
+name = "Ingenium API"
+filename = "ingeniumapi-1.0.2-NEOFORGE-MC-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/bhnA6sV8/versions/gMKN8rgX/ingeniumapi-1.0.2-NEOFORGE-MC-1.21.1.jar"
+hash-format = "sha512"
+hash = "a9ba5e1d612ad3a153bc2b63ea1872119d9e5c5111d5f853c52487af5aec8a40b2a1107cfe79c9879fc925bd3b2a56b01363444d06c9525a3516885d4f4fa30e"
+
+[update.modrinth]
+mod-id = "bhnA6sV8"
+version = "gMKN8rgX"

@@ -2,7 +2,7 @@
 // To change it, just edit the lines below (keep the quotes and commas).
 // Color codes: §6 gold  §e yellow  §f white  §7 gray  §a green  §b aqua  §l bold
 const WELCOME = {
-  version: '1.2.2',
+  version: '1.2.3',
   delayTicks: 60,   // wait 3 seconds so it shows after the other join messages
   lines: [
     '§8§m                                                    ',

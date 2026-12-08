@@ -1,0 +1,12 @@
+name = "Create:Relics integration"
+filename = "createrelics-1.5.1.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "6fcc139c7d89844a22453aac9b527d3ab6d08480"
+
+[update.curseforge]
+file-id = 8645544
+project-id = 1551440

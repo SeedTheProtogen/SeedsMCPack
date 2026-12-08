@@ -965,7 +965,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
-hash = "6c627a020a2e46dc8fe790718d139994e1603705838430f56dbd7dceb8be6b6e"
+hash = "70d3d4ef457a60de6606222d11f29bab13be8615c20bd89f80dccf7addf72d31"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
@@ -973,7 +973,7 @@ hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
 file = "kubejs/client_scripts/whats_new.js"
-hash = "c5e7f2abc06ab642434628cdc32fbb784ba9071724737fb53687c29cdfa19977"
+hash = "8189f2611b52cc9199d7f7f85e68c8887c99b00c105464aace496eb46eff6781"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -1000,8 +1000,12 @@ file = "kubejs/server_scripts/cash.js"
 hash = "4a0624a1afb287bac74e22a3152304bb30d531ea6a56ad27cb6c4c75279c0946"
 
 [[files]]
+file = "kubejs/server_scripts/mod_notices.js"
+hash = "998c0f0e45d7f48a00c88bf69c76e9dba5d07ea9ffa7ce9680579b77a55d4ee5"
+
+[[files]]
 file = "kubejs/server_scripts/welcome.js"
-hash = "331335ec63d3e61c7fc7def156bad2f6526b4ec98546bf5c82cd9dd4f72399ea"
+hash = "54998408bfa311de611f7e6d70ff87a833729de4ce2e4aa836e125957b6b0008"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
@@ -1015,6 +1019,11 @@ metafile = true
 [[files]]
 file = "mods/ae2.pw.toml"
 hash = "b22753e3b08410e3e2ee832d8259aa2c293bb81b5409ff2ea1806efb7ae16249"
+metafile = true
+
+[[files]]
+file = "mods/aero-ship-buoyancy.pw.toml"
+hash = "c267beed324a11ee42af7e7e05367e484956a402c39dc568b2ab325082ef2b63"
 metafile = true
 
 [[files]]
@@ -1055,6 +1064,11 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "c92e267b20cfa100ee167fb9ba77089ae254c997c036e4ced561a90239400eb9"
+metafile = true
+
+[[files]]
+file = "mods/artifacts.pw.toml"
+hash = "a8a10cf686f0d06e9792fd70bdfb2226772bcdad148f4b6bd53e77afa5067f90"
 metafile = true
 
 [[files]]
@@ -1148,6 +1162,11 @@ hash = "9632a4fc916a806b2c1c57aa4a1055af3cc8d45e293ec12a5b8e1328f2d5a1e0"
 metafile = true
 
 [[files]]
+file = "mods/create-aeronautics-throwable-rope-connector.pw.toml"
+hash = "aef1acdcebf4bd15900f2d7758cc4fd67baebc64f21d89e20eb741cb5ca0951b"
+metafile = true
+
+[[files]]
 file = "mods/create-aeronautics.pw.toml"
 hash = "bb766164c5698cc33aae154098b41f46d28d12c36a1f699b491c8d47cd2f8fe9"
 metafile = true
@@ -1170,6 +1189,11 @@ metafile = true
 [[files]]
 file = "mods/create-deco.pw.toml"
 hash = "719e3806ee365aa3091084a05d6d10174fb3537afd0f2065bb5f0573efcab7d5"
+metafile = true
+
+[[files]]
+file = "mods/create-deep-seas.pw.toml"
+hash = "fcdcc253b2f6385e1df1db7b18030690a32d0c2204baee9104db163c0ab02e74"
 metafile = true
 
 [[files]]
@@ -1205,6 +1229,16 @@ metafile = true
 [[files]]
 file = "mods/create-new-age.pw.toml"
 hash = "6ccba616fea274c313362a6b05769d1eb73afc3e8eb4c6dae21bf2c075102596"
+metafile = true
+
+[[files]]
+file = "mods/create-relics-integration.pw.toml"
+hash = "029123e070ab180e4159d47d2f66f4482f74b4de8cbbe5bac765456a0cac63e4"
+metafile = true
+
+[[files]]
+file = "mods/create-relics-plus.pw.toml"
+hash = "a8aa27705c8bd852c82fbe63e5547effc0b8744fd857a12e06274cff2841d604"
 metafile = true
 
 [[files]]
@@ -1357,6 +1391,11 @@ hash = "9b23f3314640160820c714deb63ae2dd877659e6ea9c8436ad95fc6c38cf098f"
 metafile = true
 
 [[files]]
+file = "mods/forsaken-relics.pw.toml"
+hash = "5dc6c5e79103e55734f3fcc0f5f30fa5b3ea56fa7334c19a5008c90edfe46176"
+metafile = true
+
+[[files]]
 file = "mods/ftb-chunks-forge.pw.toml"
 hash = "2619146b0c07abf0aa7d9171efed3cd7797d4ffa092a06c4383ed697044afeeb"
 metafile = true
@@ -1464,6 +1503,11 @@ metafile = true
 [[files]]
 file = "mods/industrial-foregoing.pw.toml"
 hash = "8b97d9412251496e428a55ba79fd9a482b108efeb65f6808ac87d10559a5af6f"
+metafile = true
+
+[[files]]
+file = "mods/ingeniumapi.pw.toml"
+hash = "980b25e308c5b09f1b771cbd351181582a6902bd9781b45ca5b70e363478a896"
 metafile = true
 
 [[files]]
@@ -1637,6 +1681,11 @@ hash = "d59aaf24248203ef1f501f83fe33fc7a404677b815d270d02cbb1ba7adc69892"
 metafile = true
 
 [[files]]
+file = "mods/reliquified-artifacts.pw.toml"
+hash = "d1ecb8ef84cf2972ae8d1cd60cb4086f7bff195392146f3b55334b8e41dabbda"
+metafile = true
+
+[[files]]
 file = "mods/resourceful-config.pw.toml"
 hash = "777a0487c2b458701bc6689ce665df23990d2d9cf16213346d53c9cade35c2cf"
 metafile = true
@@ -1677,6 +1726,11 @@ hash = "198dee0d5008e01e289cbf138b8d1166ae5745d1133665e79417259413d00aa8"
 metafile = true
 
 [[files]]
+file = "mods/shippy-ships.pw.toml"
+hash = "b7be6a9817ff1ad65ac9f7e7d4f02ce8ee75f13e3c64a0854920630d18f70272"
+metafile = true
+
+[[files]]
 file = "mods/shrink.pw.toml"
 hash = "e1ce6d5c55ee1c6ff6a6f06be60c696a6a221a9006efd391215e8fbdee9dc589"
 metafile = true
@@ -1684,6 +1738,11 @@ metafile = true
 [[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "bb456d37bb5c6785b6e412ae25922156206d6823cecacd26489c8dee0e22b4cb"
+metafile = true
+
+[[files]]
+file = "mods/small-ships.pw.toml"
+hash = "7e81efd80de61fb3bb1ad176f1d6c232ca7ec7369c17bfd3ad4b4b003a61ac70"
 metafile = true
 
 [[files]]

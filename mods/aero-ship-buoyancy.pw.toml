@@ -1,0 +1,12 @@
+name = "Aero Ship Buoyancy"
+filename = "aero_ship_buoyancy-1.4.0.jar"
+side = "both"
+
+[download]
+mode = "metadata:curseforge"
+hash-format = "sha1"
+hash = "9e893996141c522dc9c5e8ef45cb305151eb344a"
+
+[update.curseforge]
+file-id = 9581742
+project-id = 1801248

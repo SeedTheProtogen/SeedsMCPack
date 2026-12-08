@@ -1,0 +1,12 @@
+name = "Shippy Ships"
+filename = "shippy_ships-211.25.1-NEOFORGE.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/oxBNHOmi/versions/BD6nH3bv/shippy_ships-211.25.1-NEOFORGE.jar"
+hash-format = "sha512"
+hash = "5debd4cfd3cc978b4df001bc92eee73da2a19e76e3d661e41afae9d718a91597b7214c94bfd8740d828b6fe05eaed56850b1585cbc38ba6ac77817ec728a8019"
+
+[update.modrinth]
+mod-id = "oxBNHOmi"
+version = "BD6nH3bv"
