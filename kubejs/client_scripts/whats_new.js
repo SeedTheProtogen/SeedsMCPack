@@ -1,9 +1,9 @@
 // Seed's Fan Modpack - "what's new" text at the bottom of the title screen.
 // To change it for the next update, just edit the lines below (keep the quotes and commas).
 const WHATS_NEW = [
-  "Seed's Fan Modpack v1.2.4 - What's new:",
-  'Voice chat (press V), MP3 music discs, fog toggle',
-  'Shop rebalance, AFK system'
+  "Seed's Fan Modpack v1.3.0 - What's new:",
+  'The Aether! Huge new questbook with loot crates',
+  'Custom death sound'
 ]
 const WHATS_NEW_COLOR = 0xAAAAAA // gray
 

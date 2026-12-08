@@ -968,12 +968,20 @@ file = "kubejs/assets/minecraft/texts/splashes.txt"
 hash = "5a0dcb09f0d3e8d6ce9b5a1a8d72f24940b920183d525d1d73a8f740f827bc85"
 
 [[files]]
+file = "kubejs/assets/seedsfan/sounds.json"
+hash = "73287624231b24e1e05dbe6d83441dd657f00ed143bb88c97c372552a9e0934a"
+
+[[files]]
+file = "kubejs/assets/seedsfan/sounds/death.ogg"
+hash = "e9d02465c5176d48bcf84879a5e11bc4159a2c8265f3c0b53873126c2fc38bd6"
+
+[[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
 file = "kubejs/client_scripts/whats_new.js"
-hash = "96263f56826cffa2e63231fbd06783db32cd0086683ef79061580ecabb681b48"
+hash = "81be28fe595b5cd2fb8a28c6cfdad35455028eb31eec3d680a73ad040754bd60"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -1004,8 +1012,16 @@ file = "kubejs/server_scripts/cash.js"
 hash = "070e30b41a1229f2bc3f305f6ba190bfce6e5ba906c6b2dba34d50e4b73a1ed2"
 
 [[files]]
+file = "kubejs/server_scripts/death_sound.js"
+hash = "c16e5e7e2a8f967a99aa3e184c478513efec65136a5e078c33c48b81e73ba049"
+
+[[files]]
 file = "kubejs/server_scripts/mod_notices.js"
 hash = "998c0f0e45d7f48a00c88bf69c76e9dba5d07ea9ffa7ce9680579b77a55d4ee5"
+
+[[files]]
+file = "kubejs/server_scripts/quest_rewards.js"
+hash = "8e305730c005b3fa4af1e6f39ca0b3355a2885948adceb416a71fb85b506a7c7"
 
 [[files]]
 file = "kubejs/server_scripts/welcome.js"
@@ -1028,6 +1044,11 @@ metafile = true
 [[files]]
 file = "mods/aero-ship-buoyancy.pw.toml"
 hash = "c267beed324a11ee42af7e7e05367e484956a402c39dc568b2ab325082ef2b63"
+metafile = true
+
+[[files]]
+file = "mods/aether.pw.toml"
+hash = "24a4f42b42e140cb83e6ad437024a9f3c570c888092a6e2c3d6eb7aa220c7d34"
 metafile = true
 
 [[files]]
@@ -1642,6 +1663,11 @@ metafile = true
 [[files]]
 file = "mods/oh-the-trees-youll-grow.pw.toml"
 hash = "a1a42fd5bfef099ecb0e14766e9b6b1908eb0b86aab96ca202ac3415585247c8"
+metafile = true
+
+[[files]]
+file = "mods/owo-lib.pw.toml"
+hash = "8978b79ee7682af4619775c3003db32b07d9abef8952ddbb0ca9230bb61bc5b5"
 metafile = true
 
 [[files]]

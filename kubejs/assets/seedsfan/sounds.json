@@ -1,0 +1,6 @@
+{
+  "player_death": {
+    "subtitle": "You died",
+    "sounds": [ { "name": "seedsfan:death", "stream": false } ]
+  }
+}
