@@ -965,7 +965,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
-hash = "70d3d4ef457a60de6606222d11f29bab13be8615c20bd89f80dccf7addf72d31"
+hash = "5a0dcb09f0d3e8d6ce9b5a1a8d72f24940b920183d525d1d73a8f740f827bc85"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
@@ -973,7 +973,7 @@ hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
 file = "kubejs/client_scripts/whats_new.js"
-hash = "8189f2611b52cc9199d7f7f85e68c8887c99b00c105464aace496eb46eff6781"
+hash = "96263f56826cffa2e63231fbd06783db32cd0086683ef79061580ecabb681b48"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -996,8 +996,12 @@ file = "kubejs/data/seedsfan/tags/worldgen/structure/create.json"
 hash = "f2ab9d3a26f8db2dec6595141815be4e7ae11393ab28ea126e64b055c5a35463"
 
 [[files]]
+file = "kubejs/server_scripts/afk.js"
+hash = "0a2cce6fb17396df93cc5137b132df7ab962fd3a3488cfe835a0c570122d3d48"
+
+[[files]]
 file = "kubejs/server_scripts/cash.js"
-hash = "4a0624a1afb287bac74e22a3152304bb30d531ea6a56ad27cb6c4c75279c0946"
+hash = "070e30b41a1229f2bc3f305f6ba190bfce6e5ba906c6b2dba34d50e4b73a1ed2"
 
 [[files]]
 file = "kubejs/server_scripts/mod_notices.js"
@@ -1005,7 +1009,7 @@ hash = "998c0f0e45d7f48a00c88bf69c76e9dba5d07ea9ffa7ce9680579b77a55d4ee5"
 
 [[files]]
 file = "kubejs/server_scripts/welcome.js"
-hash = "54998408bfa311de611f7e6d70ff87a833729de4ce2e4aa836e125957b6b0008"
+hash = "b55b9e9679ef87e2a4784dfefda67c3d90d32b77fe9e68b5cde12fac366e370b"
 
 [[files]]
 file = "kubejs/startup_scripts/main.js"
@@ -1736,6 +1740,11 @@ hash = "e1ce6d5c55ee1c6ff6a6f06be60c696a6a221a9006efd391215e8fbdee9dc589"
 metafile = true
 
 [[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "cc9eb0a85f4c78a2c3ac73ed156d614926062a6b31c912fb463a57d3f46d2507"
+metafile = true
+
+[[files]]
 file = "mods/slice-and-dice.pw.toml"
 hash = "bb456d37bb5c6785b6e412ae25922156206d6823cecacd26489c8dee0e22b4cb"
 metafile = true
@@ -1748,6 +1757,11 @@ metafile = true
 [[files]]
 file = "mods/snassets-library-particles.pw.toml"
 hash = "6f0fd42cc0e4d3915b2d4e6ea53c9225ea6d7220bf31b230c957fdbc3e692075"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "fabc18bf3ea03b203419ce4c23881481d9500ad958e57d01b6ae628d3d8213ab"
 metafile = true
 
 [[files]]
@@ -1803,6 +1817,11 @@ metafile = true
 [[files]]
 file = "mods/toms-storage.pw.toml"
 hash = "6af2d566831cbfd4aa0e516800843c5918aed4920f0ca661da05cd7b9de582be"
+metafile = true
+
+[[files]]
+file = "mods/vaocorp-music-discs.pw.toml"
+hash = "96c86f1dc840eb2bf5d960e6822a5abfacedab9bc69f13680b9622ab37d3e299"
 metafile = true
 
 [[files]]

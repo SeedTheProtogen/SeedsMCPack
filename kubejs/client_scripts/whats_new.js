@@ -1,9 +1,9 @@
 // Seed's Fan Modpack - "what's new" text at the bottom of the title screen.
 // To change it for the next update, just edit the lines below (keep the quotes and commas).
 const WHATS_NEW = [
-  "Seed's Fan Modpack v1.2.3 - What's new:",
-  'Relics add-ons, Shippy Ships, Small Ships, Create Deep Seas',
-  'Rope launchers, better boat floating, Discord moderation'
+  "Seed's Fan Modpack v1.2.4 - What's new:",
+  'Voice chat (press V), MP3 music discs, fog toggle',
+  'Shop rebalance, AFK system'
 ]
 const WHATS_NEW_COLOR = 0xAAAAAA // gray
 

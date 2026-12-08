@@ -1,12 +1,12 @@
 name = "Seed's Fan Modpack"
 author = "SeedTheProtogen"
-version = "1.2.3"
+version = "1.2.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "eeef713b7a43ff3a94acf4e79d82e3f9cb9820d76c6318ef8dfc3049e23fb2ce"
+hash = "922048eda6d2852f757c3f7c7da1c64d3396e2a6cfcb0471487708943c6bd5c1"
 
 [versions]
 minecraft = "1.21.1"

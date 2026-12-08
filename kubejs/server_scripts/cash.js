@@ -26,9 +26,9 @@ const CASH = {
   maxBalance: 1000000000,      // hard cap so nothing overflows
 
   // /daily: base + streakBonus * (streak - 1), streak capped at maxStreak days
-  dailyBase: 100,
-  dailyStreakBonus: 25,
-  dailyMaxStreak: 7,           // day 7+ pays 100 + 25*6 = 250
+  dailyBase: 50,
+  dailyStreakBonus: 10,
+  dailyMaxStreak: 7,           // day 7+ pays 50 + 10*6 = 110
   dailyCooldownHours: 20,      // can claim again after 20 h...
   dailyStreakWindowHours: 48,  // ...and keeps the streak if claimed within 48 h
 
@@ -45,93 +45,95 @@ const CASH = {
   // /sell prices: Cash paid per ONE item
   sell: {
     'minecraft:coal': 1,
-    'minecraft:iron_ingot': 2,
+    'minecraft:iron_ingot': 1,
     'minecraft:copper_ingot': 1,
-    'minecraft:gold_ingot': 4,
+    'minecraft:gold_ingot': 2,
     'minecraft:redstone': 1,
     'minecraft:lapis_lazuli': 1,
-    'minecraft:emerald': 10,
-    'minecraft:diamond': 40,
-    'minecraft:netherite_ingot': 400,
-    'minecraft:ender_pearl': 4,
-    'minecraft:blaze_rod': 6,
-    'minecraft:nether_star': 1000,
-    'create:zinc_ingot': 2,
-    'create:brass_ingot': 5,
-    'mekanism:ingot_osmium': 3,
-    'mekanism:ingot_steel': 6,
-    'ae2:certus_quartz_crystal': 2,
-    'ae2:fluix_crystal': 4,
-    'powah:uraninite': 3,
+    'minecraft:emerald': 5,
+    'minecraft:diamond': 20,
+    'minecraft:netherite_ingot': 200,
+    'minecraft:ender_pearl': 2,
+    'minecraft:blaze_rod': 3,
+    'minecraft:nether_star': 500,
+    'create:zinc_ingot': 1,
+    'create:brass_ingot': 2,
+    'mekanism:ingot_osmium': 1,
+    'mekanism:ingot_steel': 3,
+    'ae2:certus_quartz_crystal': 1,
+    'ae2:fluix_crystal': 2,
+    'powah:uraninite': 1,
     'mysticalagriculture:inferium_essence': 1,
-    'allthemodium:allthemodium_ingot': 150,
-    'allthemodium:vibranium_ingot': 300,
-    'allthemodium:unobtainium_ingot': 600,
+    'allthemodium:allthemodium_ingot': 75,
+    'allthemodium:vibranium_ingot': 150,
+    'allthemodium:unobtainium_ingot': 300,
   },
 
-  // /shop: categories -> items.  name: [item, how many you get, price in Cash]
+  // /shop: categories -> items.  name: [item, how many you get, price in Cash, max buys per day]
   // Item names must be unique across ALL categories (they're what /shop buy uses).
+  // Max buys per day is optional (default shopDefaultDailyLimit). The limit resets at midnight (server time).
+  shopDefaultDailyLimit: 5,
   shop: {
     basics: { label: 'Basics', items: {
-      bread:       ['minecraft:bread', 16, 30],
-      steak:       ['minecraft:cooked_beef', 16, 50],
-      goldenapple: ['minecraft:golden_apple', 4, 300],
-      torches:     ['minecraft:torch', 64, 40],
-      saplings:    ['minecraft:oak_sapling', 16, 20],
-      bonemeal:    ['minecraft:bone_meal', 64, 60],
-      fireworks:   ['minecraft:firework_rocket', 64, 200],
+      bread:       ['minecraft:bread', 16, 30, 10],
+      steak:       ['minecraft:cooked_beef', 16, 60, 10],
+      goldenapple: ['minecraft:golden_apple', 4, 1200, 1],
+      torches:     ['minecraft:torch', 64, 40, 10],
+      saplings:    ['minecraft:oak_sapling', 16, 20, 10],
+      bonemeal:    ['minecraft:bone_meal', 64, 100],
+      fireworks:   ['minecraft:firework_rocket', 64, 600, 2],
     } },
     building: { label: 'Building', items: {
-      logs:        ['minecraft:oak_log', 64, 80],
-      stonebricks: ['minecraft:stone_bricks', 64, 50],
-      glass:       ['minecraft:glass', 64, 60],
-      concrete:    ['minecraft:white_concrete', 64, 80],
-      smoothquartz:['minecraft:smooth_quartz', 16, 120],
-      slime:       ['minecraft:slime_ball', 16, 120],
+      logs:        ['minecraft:oak_log', 64, 100, 10],
+      stonebricks: ['minecraft:stone_bricks', 64, 60, 10],
+      glass:       ['minecraft:glass', 64, 80, 10],
+      concrete:    ['minecraft:white_concrete', 64, 100, 10],
+      smoothquartz:['minecraft:smooth_quartz', 16, 200],
+      slime:       ['minecraft:slime_ball', 16, 400, 2],
     } },
     resources: { label: 'Resources', items: {
-      iron:        ['minecraft:iron_ingot', 16, 100],
-      gold:        ['minecraft:gold_ingot', 16, 150],
-      diamond:     ['minecraft:diamond', 1, 120],
-      enderpearls: ['minecraft:ender_pearl', 8, 80],
-      blazerods:   ['minecraft:blaze_rod', 8, 120],
-      coalblocks:  ['minecraft:coal_block', 16, 200],
-      planefuel:   ['densefuel:dense_fuel', 16, 150],
+      iron:        ['minecraft:iron_ingot', 16, 300, 3],
+      gold:        ['minecraft:gold_ingot', 16, 400, 3],
+      diamond:     ['minecraft:diamond', 1, 1000, 2],
+      enderpearls: ['minecraft:ender_pearl', 8, 300, 2],
+      blazerods:   ['minecraft:blaze_rod', 8, 500, 2],
+      coalblocks:  ['minecraft:coal_block', 16, 300, 3],
+      planefuel:   ['densefuel:dense_fuel', 16, 300, 3],
     } },
     tech: { label: 'Tech', items: {
-      andesite:    ['create:andesite_alloy', 32, 200],
-      brass:       ['create:brass_ingot', 16, 200],
-      cogwheels:   ['create:cogwheel', 32, 150],
-      shafts:      ['create:shaft', 64, 100],
-      osmium:      ['mekanism:ingot_osmium', 16, 150],
-      steel:       ['mekanism:ingot_steel', 16, 250],
-      certus:      ['ae2:certus_quartz_crystal', 16, 100],
-      fluix:       ['ae2:fluix_crystal', 16, 200],
-      silicon:     ['ae2:silicon', 16, 120],
-      skystone:    ['ae2:sky_stone_block', 16, 150],
+      andesite:    ['create:andesite_alloy', 32, 400, 3],
+      brass:       ['create:brass_ingot', 16, 1000, 2],
+      cogwheels:   ['create:cogwheel', 32, 500, 3],
+      shafts:      ['create:shaft', 64, 250, 3],
+      osmium:      ['mekanism:ingot_osmium', 16, 600, 2],
+      steel:       ['mekanism:ingot_steel', 16, 1200, 2],
+      certus:      ['ae2:certus_quartz_crystal', 16, 500, 2],
+      fluix:       ['ae2:fluix_crystal', 16, 1000, 2],
+      silicon:     ['ae2:silicon', 16, 500, 2],
+      skystone:    ['ae2:sky_stone_block', 16, 600, 2],
     } },
     farming: { label: 'Farming', items: {
-      essence:     ['mysticalagriculture:inferium_essence', 64, 150],
-      inferiumseeds: ['mysticalagriculture:inferium_seeds', 4, 400],
-      prosperity:  ['mysticalagriculture:prosperity_shard', 16, 300],
-      fertilizer:  ['mysticalagriculture:fertilized_essence', 16, 200],
-      villager:    ['minecraft:villager_spawn_egg', 1, 1500],
-      bee:         ['minecraft:bee_spawn_egg', 1, 500],
+      essence:     ['mysticalagriculture:inferium_essence', 64, 600, 2],
+      inferiumseeds: ['mysticalagriculture:inferium_seeds', 4, 2500, 1],
+      prosperity:  ['mysticalagriculture:prosperity_shard', 16, 1500, 1],
+      fertilizer:  ['mysticalagriculture:fertilized_essence', 16, 800, 2],
+      villager:    ['minecraft:villager_spawn_egg', 1, 6000, 1],
+      bee:         ['minecraft:bee_spawn_egg', 1, 2000, 1],
     } },
     travel: { label: 'Travel', items: {
-      waystone:    ['waystones:waystone', 1, 800],
-      warpstone:   ['waystones:warp_stone', 1, 1500],
-      warpdust:    ['waystones:warp_dust', 8, 150],
-      returnscroll:['waystones:return_scroll', 4, 200],
-      saddle:      ['minecraft:saddle', 1, 200],
-      nametag:     ['minecraft:name_tag', 1, 150],
+      waystone:    ['waystones:waystone', 1, 2500, 1],
+      warpstone:   ['waystones:warp_stone', 1, 6000, 1],
+      warpdust:    ['waystones:warp_dust', 8, 500, 2],
+      returnscroll:['waystones:return_scroll', 4, 600, 2],
+      saddle:      ['minecraft:saddle', 1, 500, 1],
+      nametag:     ['minecraft:name_tag', 1, 400, 2],
     } },
     rare: { label: 'Rare', items: {
-      xpbottle:    ['minecraft:experience_bottle', 16, 250],
-      backpack:    ['sophisticatedbackpacks:backpack', 1, 300],
-      shulkershells: ['minecraft:shulker_shell', 2, 1500],
-      totem:       ['minecraft:totem_of_undying', 1, 5000],
-      elytra:      ['minecraft:elytra', 1, 25000],
+      xpbottle:    ['minecraft:experience_bottle', 16, 1000, 2],
+      backpack:    ['sophisticatedbackpacks:backpack', 1, 1500, 1],
+      shulkershells: ['minecraft:shulker_shell', 2, 8000, 1],
+      totem:       ['minecraft:totem_of_undying', 1, 25000, 1],
+      elytra:      ['minecraft:elytra', 1, 150000, 1],
     } },
   },
 }
@@ -427,11 +429,27 @@ ServerEvents.commandRegistry(event => {
     let entry = found ? found.entry : null
     if (!entry) { tell(p, '§cNo shop item called "' + key + '". Type /shop to see the list.'); return 0 }
     if (times <= 0 || times > 64) { tell(p, '§cBuy between 1 and 64 at a time.'); return 0 }
+    let limit = entry.length > 3 ? entry[3] : CASH.shopDefaultDailyLimit
+    let acc = account(server, uuidOf(p), nameOf(p)).tag
+    let d = new Date()
+    let today = d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate()
+    if (String(acc.getString('shopDay')) !== today || !acc.contains('shopBuys')) {
+      acc.putString('shopDay', today)
+      acc.put('shopBuys', new $CompoundTag())
+    }
+    let buys = acc.getCompound('shopBuys')
+    let used = buys.getInt(key)
+    if (used + times > limit) {
+      let left = Math.max(0, limit - used)
+      tell(p, '§cYou can only buy ' + key + ' ' + limit + 'x per day. ' + (left > 0 ? 'You have ' + left + ' left today.' : 'Come back tomorrow!'))
+      return 0
+    }
     let cost = entry[2] * times
     if (getBal(server, p) < cost) { tell(p, '§cThat costs ' + fmt(cost) + ' but you have ' + fmt(getBal(server, p)) + '.'); return 0 }
     addBal(server, p, -cost)
+    buys.putInt(key, used + times)
     let n = entry[1] * times
-    while (n > 0) { const s = Math.min(n, 64); p.give(Item.of(entry[0], s)); n -= s }
+    while (n > 0) { var st = Math.min(n, 64); p.give(Item.of(entry[0], st)); n -= st }
     tell(p, '§aBought ' + (entry[1] * times) + 'x ' + key + ' for §e' + fmt(cost) + '§a. Balance: ' + fmt(getBal(server, p)))
     logTx(nameOf(p) + ' bought ' + times + 'x ' + key + ' for ' + cost)
     return 1
@@ -451,7 +469,8 @@ ServerEvents.commandRegistry(event => {
     reply(ctx, '§e' + cat.label + ' §7(/shop buy <name> [times])')
     Object.keys(cat.items).forEach(k => {
       let e = cat.items[k]
-      reply(ctx, '§f' + k + ' §7- ' + e[1] + 'x ' + e[0] + ' for §e' + fmt(e[2]))
+      let lim = e.length > 3 ? e[3] : CASH.shopDefaultDailyLimit
+      reply(ctx, '§f' + k + ' §7- ' + e[1] + 'x ' + e[0] + ' for §e' + fmt(e[2]) + ' §8(max ' + lim + '/day)')
     })
     return 1
   }
