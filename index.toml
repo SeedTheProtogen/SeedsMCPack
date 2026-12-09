@@ -964,6 +964,10 @@ file = "kubejs/README.txt"
 hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
+file = "kubejs/assets/ftbquests/ftb_quests_theme.txt"
+hash = "5468a4c138fe124fa5c0650385c7912b52621aadaec0be8a2b4bb52b65dac4f4"
+
+[[files]]
 file = "kubejs/assets/minecraft/texts/splashes.txt"
 hash = "5a0dcb09f0d3e8d6ce9b5a1a8d72f24940b920183d525d1d73a8f740f827bc85"
 
@@ -974,6 +978,10 @@ hash = "73287624231b24e1e05dbe6d83441dd657f00ed143bb88c97c372552a9e0934a"
 [[files]]
 file = "kubejs/assets/seedsfan/sounds/death.ogg"
 hash = "e9d02465c5176d48bcf84879a5e11bc4159a2c8265f3c0b53873126c2fc38bd6"
+
+[[files]]
+file = "kubejs/assets/seedsfan/textures/gui/quest_bg.png"
+hash = "cc63dee1ab41cd43ae7861cbba7e669fff5b67812c5be30f314cf645d4a27b05"
 
 [[files]]
 file = "kubejs/assets/smallships/lang/en_us.json"

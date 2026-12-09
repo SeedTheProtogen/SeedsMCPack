@@ -1,0 +1,2 @@
+[*]
+background: seedsfan:textures/gui/quest_bg.png
