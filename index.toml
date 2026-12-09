@@ -976,12 +976,76 @@ file = "kubejs/assets/seedsfan/sounds/death.ogg"
 hash = "e9d02465c5176d48bcf84879a5e11bc4159a2c8265f3c0b53873126c2fc38bd6"
 
 [[files]]
+file = "kubejs/assets/smallships/lang/en_us.json"
+hash = "dea2b425365de3507d50ab8cbfde3c393e30c9c029f2f814dac5901fb9f70de1"
+
+[[files]]
+file = "kubejs/assets/smallships/models/item/aether_skyroot_brigg.json"
+hash = "7972ca664704aabc4881d0dfa835cd2a286c87404c447678e00c7bb02197092f"
+
+[[files]]
+file = "kubejs/assets/smallships/models/item/aether_skyroot_caravel.json"
+hash = "8b5787e573d29561e37a861cd068f89fddc946b7d971b309d264c4d66a7dbc78"
+
+[[files]]
+file = "kubejs/assets/smallships/models/item/aether_skyroot_cog.json"
+hash = "6ed5e2a9b554d60234960697ad7f2ce18f1c49a681849f63e74b74d4425ae5a7"
+
+[[files]]
+file = "kubejs/assets/smallships/models/item/aether_skyroot_dhow.json"
+hash = "f76ced36961a3a24396136425217a02b0867bb9497bb7fb50386ce543128a1a8"
+
+[[files]]
+file = "kubejs/assets/smallships/models/item/aether_skyroot_drakkar.json"
+hash = "1d3d854d3803c13bf7d4558b5a7a1df960b055735e0d8047f1639759f1c71b03"
+
+[[files]]
+file = "kubejs/assets/smallships/models/item/aether_skyroot_galleon.json"
+hash = "7d95afe53d97690504b099bd3db5bb4ef714dbd14499e1f5ffbbd0106000e777"
+
+[[files]]
+file = "kubejs/assets/smallships/models/item/aether_skyroot_galley.json"
+hash = "e6d67adbf145b9ad7b16e3a9edf146a4fd47ec08109d64a50e6b77a5ed53b167"
+
+[[files]]
+file = "kubejs/assets/smallships/textures/entity/ship/aether/skyroot.png"
+hash = "59542a919b329ac7e144a57968f19c7a85561bf57515a1d7d4fe2c6c035f71cc"
+
+[[files]]
+file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_brigg.png"
+hash = "8d4dd522e20aff5bc889b717b0ea14653bb667151c5d84dca077622a16810fc3"
+
+[[files]]
+file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_caravel.png"
+hash = "9f2ee59521b2de1d477c1b2e60b9689f534a37cc0e7b46926ba89bcb54417f5b"
+
+[[files]]
+file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_cog.png"
+hash = "93d7573b6ce2c40a4a4556b8d40bfe18b8824076ad2eaf82e1d8e8d2c6cf3780"
+
+[[files]]
+file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_dhow.png"
+hash = "4fab9577608310752e19e24b920e1a9792a58b3b731be03a75bb24c4e5292b49"
+
+[[files]]
+file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_drakkar.png"
+hash = "d77dcee87ab5f86a0813a9d72758f217d623db18ecf21980271ac4f468cfe65e"
+
+[[files]]
+file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_galleon.png"
+hash = "b85e4c2408abc3b2f64dd227bec6f06bc300aaa9b26f5a505b3e1263a37ba534"
+
+[[files]]
+file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_galley.png"
+hash = "e37e850681da50519c776391d5e933c9f15fed30f7e2b5b0c7d487303a033feb"
+
+[[files]]
 file = "kubejs/client_scripts/main.js"
 hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
 file = "kubejs/client_scripts/whats_new.js"
-hash = "81be28fe595b5cd2fb8a28c6cfdad35455028eb31eec3d680a73ad040754bd60"
+hash = "54d9631763f91ae64242e36f0c744806ab991b4f0c45d2156b0e7a0f4bc4557d"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -1032,8 +1096,18 @@ file = "kubejs/startup_scripts/main.js"
 hash = "5c4659e7bb368960801ccfce24ac3493fa14aae88a7e17b2a9cdfe1931985ffe"
 
 [[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "7e40a4d1d2e83d905a8e5ce6638df0c432e0d171398b1cee5ca6797583cd8d81"
+metafile = true
+
+[[files]]
 file = "mods/abyssborne.pw.toml"
 hash = "a153ef22b3797c24bf967e757559cfd2d29de87943520e9eac43dbc87984cccf"
+metafile = true
+
+[[files]]
+file = "mods/ad-astra.pw.toml"
+hash = "dfc98069e6c724f3eb0f11b34d6c1fcf32b321681334be4ca01452bca1c89742"
 metafile = true
 
 [[files]]
@@ -1159,6 +1233,16 @@ metafile = true
 [[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "4517ac2439ff207e0eff4ada7b0093af14a8fd693f09846316b98a99a834ef4f"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "d46195b57b77b66bb7a9fed8aac664d182135a0933b1f5b1fab50d7f07257335"
+metafile = true
+
+[[files]]
+file = "mods/common-storage-lib.pw.toml"
+hash = "ebc2eabe9934bfc4bba8c8e9bcac1a5bb5d20527181a42d054e5c20657f9c796"
 metafile = true
 
 [[files]]
@@ -1536,6 +1620,11 @@ hash = "980b25e308c5b09f1b771cbd351181582a6902bd9781b45ca5b70e363478a896"
 metafile = true
 
 [[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "f0586f964d55cc680f926463dbf4a0abecbd173c79e9327810f82785d0722011"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "7a8146b9e25966b5172fb584f6d6fdf2fde99588021020735abe461e6392522e"
 metafile = true
@@ -1573,6 +1662,16 @@ metafile = true
 [[files]]
 file = "mods/leaves-be-gone.pw.toml"
 hash = "6386f10b46056fc8f003d62715faab06527143bb9a9afb40f7e6a922abd74ede"
+metafile = true
+
+[[files]]
+file = "mods/libipn.pw.toml"
+hash = "c6255f8dd869f1ac0d01f8015f46a8116f8654a11a5bce02a99f7696d27c8da6"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "e7c9483821dda4813a830a2c05b36730dfc7bfaf0d6fe0df78e33621b117b47b"
 metafile = true
 
 [[files]]
@@ -1678,6 +1777,11 @@ metafile = true
 [[files]]
 file = "mods/polylib.pw.toml"
 hash = "f9fe9c122ad5b3730396daedb06e21bc52ccf4a694806924d1d7700e027f50b8"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "0a623d8fc7f23e18e522abe56eb5cd2bf775ab1d48e90a9ab293b6ce89d7e78c"
 metafile = true
 
 [[files]]
@@ -1833,6 +1937,11 @@ metafile = true
 [[files]]
 file = "mods/terrablender.pw.toml"
 hash = "ad981b8558a7882655d20ed2e8d5daa4b97489368045426f581bfe3762c547c2"
+metafile = true
+
+[[files]]
+file = "mods/the-undergarden.pw.toml"
+hash = "39c7d187fc0971d3dd5f195dc6f735512a004d7cc58c8ffebd1c68653c288016"
 metafile = true
 
 [[files]]

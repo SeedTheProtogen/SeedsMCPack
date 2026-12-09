@@ -1,9 +1,9 @@
 // Seed's Fan Modpack - "what's new" text at the bottom of the title screen.
 // To change it for the next update, just edit the lines below (keep the quotes and commas).
 const WHATS_NEW = [
-  "Seed's Fan Modpack v1.3.0 - What's new:",
-  'The Aether! Huge new questbook with loot crates',
-  'Custom death sound'
+  "Seed's Fan Modpack v1.3.1 - What's new:",
+  'NEW: The Undergarden + Ad Astra (space!), Polymorph, 3D Skin Layers',
+  'Inventory sorting (Inventory Profiles Next), Lithium + Clumps, voice chat fixed'
 ]
 const WHATS_NEW_COLOR = 0xAAAAAA // gray
 
