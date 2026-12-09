@@ -981,7 +981,7 @@ hash = "e9d02465c5176d48bcf84879a5e11bc4159a2c8265f3c0b53873126c2fc38bd6"
 
 [[files]]
 file = "kubejs/assets/seedsfan/textures/gui/quest_bg.png"
-hash = "cc63dee1ab41cd43ae7861cbba7e669fff5b67812c5be30f314cf645d4a27b05"
+hash = "94dbefc808f37044da66d38e6e257248f17565785633d0bc9820d6609721f68f"
 
 [[files]]
 file = "kubejs/assets/smallships/lang/en_us.json"
@@ -1017,35 +1017,35 @@ hash = "e6d67adbf145b9ad7b16e3a9edf146a4fd47ec08109d64a50e6b77a5ed53b167"
 
 [[files]]
 file = "kubejs/assets/smallships/textures/entity/ship/aether/skyroot.png"
-hash = "59542a919b329ac7e144a57968f19c7a85561bf57515a1d7d4fe2c6c035f71cc"
+hash = "dd827ff5484fe8fa855f001a2c91abf011514128fc96999ba374d2de35681780"
 
 [[files]]
 file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_brigg.png"
-hash = "8d4dd522e20aff5bc889b717b0ea14653bb667151c5d84dca077622a16810fc3"
+hash = "ef670c8c533673b9c543c205c325f611d8df1ab52cc450c2092cff6965dbab40"
 
 [[files]]
 file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_caravel.png"
-hash = "9f2ee59521b2de1d477c1b2e60b9689f534a37cc0e7b46926ba89bcb54417f5b"
+hash = "180987ca0327ba82ab2b7ffc02841fc95c0eea78c9c4dcc1435afb3446e1e5c0"
 
 [[files]]
 file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_cog.png"
-hash = "93d7573b6ce2c40a4a4556b8d40bfe18b8824076ad2eaf82e1d8e8d2c6cf3780"
+hash = "2594ef517873bb0b9abef3e7ac612df2c90703c273b9c03aa9fe209442a9faf3"
 
 [[files]]
 file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_dhow.png"
-hash = "4fab9577608310752e19e24b920e1a9792a58b3b731be03a75bb24c4e5292b49"
+hash = "ebccad04052c912791feddf3a99427658638862b89cd296e85e40eba1c346b1e"
 
 [[files]]
 file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_drakkar.png"
-hash = "d77dcee87ab5f86a0813a9d72758f217d623db18ecf21980271ac4f468cfe65e"
+hash = "cf8cd8d73a950e02622922cfa3d723e807e447c27e7bab6f11fd61a9debd4515"
 
 [[files]]
 file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_galleon.png"
-hash = "b85e4c2408abc3b2f64dd227bec6f06bc300aaa9b26f5a505b3e1263a37ba534"
+hash = "eb85851efa01b07282a60189b7b8f77b3c04ef394da061943323307f6d44aa9d"
 
 [[files]]
 file = "kubejs/assets/smallships/textures/item/ship/aether_skyroot_galley.png"
-hash = "e37e850681da50519c776391d5e933c9f15fed30f7e2b5b0c7d487303a033feb"
+hash = "41d35dd3ff34a6273847617e765bb58bc6394d7e208069d54785330ba8786654"
 
 [[files]]
 file = "kubejs/client_scripts/main.js"
