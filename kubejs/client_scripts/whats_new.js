@@ -3,7 +3,7 @@
 const WHATS_NEW = [
   "Seed's Fan Modpack v1.3.1 - What's new:",
   'NEW: The Undergarden + Ad Astra (space!), Polymorph, 3D Skin Layers',
-  'Inventory sorting (Inventory Profiles Next), Lithium + Clumps, voice chat fixed'
+  'Lithium + Clumps for performance, voice chat fixed, new questbook look'
 ]
 const WHATS_NEW_COLOR = 0xAAAAAA // gray
 

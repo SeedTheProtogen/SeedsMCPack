@@ -1053,7 +1053,7 @@ hash = "3df46f0add819bf2602642215b5c62f0581ffdaaf97e77c80a8c4d966e05adcf"
 
 [[files]]
 file = "kubejs/client_scripts/whats_new.js"
-hash = "54d9631763f91ae64242e36f0c744806ab991b4f0c45d2156b0e7a0f4bc4557d"
+hash = "302f0f34044fb583c44912829a2ce8af29590e244d55efd2b651522537b4dcb5"
 
 [[files]]
 file = "kubejs/config/client.json"
@@ -1628,11 +1628,6 @@ hash = "980b25e308c5b09f1b771cbd351181582a6902bd9781b45ca5b70e363478a896"
 metafile = true
 
 [[files]]
-file = "mods/inventory-profiles-next.pw.toml"
-hash = "f0586f964d55cc680f926463dbf4a0abecbd173c79e9327810f82785d0722011"
-metafile = true
-
-[[files]]
 file = "mods/iris.pw.toml"
 hash = "7a8146b9e25966b5172fb584f6d6fdf2fde99588021020735abe461e6392522e"
 metafile = true
@@ -1670,11 +1665,6 @@ metafile = true
 [[files]]
 file = "mods/leaves-be-gone.pw.toml"
 hash = "6386f10b46056fc8f003d62715faab06527143bb9a9afb40f7e6a922abd74ede"
-metafile = true
-
-[[files]]
-file = "mods/libipn.pw.toml"
-hash = "c6255f8dd869f1ac0d01f8015f46a8116f8654a11a5bce02a99f7696d27c8da6"
 metafile = true
 
 [[files]]
